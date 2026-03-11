@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+  </head>
+  <link rel="icon" href="img/mixue.ico" />
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+  <style>
+    /* body {
+      height: 20000px;
+    } */
+
+    section {
+      scroll-margin-top: 50px;
+    }
+
+    .bg-pink {
+      background-color: pink;
+    }
+
+    a:hover {
+      color: red !important; /* contoh */
+    }
+
+    .nav-link.active {
+      font-weight: bold;
+      color: red !important;
+    }
+  </style>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+  <body>
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg fixed-top bg-white border-bottom">
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <img src="img/logo.jpg" alt="Logo Mixue" height="50" />
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 d-flex">
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="#products">Products</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="#franchise">Franchise</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="#contactus">Contact Us</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <!-- Hero Banner Start -->
+    <section class="bg-danger text-center text-md-start p-5 mt-5">
+      <div class="container">
+        <div class="row align-items-center flex-md-row-reverse">
+          <div class="col-md-6 text-center mb-4 mb-md-0">
+            <img src="img/hero.webp" alt="Hero" class="img-fluid" />
+          </div>
+
+          <div class="col-md-6">
+            <h1 class="fw-bold display-5">Share Sweetness & Spread Happiness</h1>
+
+            <p class="lead pb-3">I love you, you love me, Mixue Ice Cream and Tea</p>
+
+            <button class="btn btn-primary btn-lg px-4">BUY NOW</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Hero Banner End -->
+
+    <!-- ABOUT US START -->
+    <sectioni id="about" class="p-5 text-center">
+      <div class="container">
+        <h1 class="text-danger fw-bold display-4 pb-5">About Us</h1>
+        <div class="row">
+          <div class="col-md">
+            <img src="img/about1.jpg" alt="About 1" width="300" />
+          </div>
+          <div class="col-md">
+            <img src="img/about2.jpg" alt="About 2" width="300" />
+          </div>
+          <div class="col-md">
+            <img src="img/about3.jpg" alt="About 3" width="300" />
+          </div>
+        </div>
+      </div>
+    </sectioni>
+    <!-- ABOUT US END -->
+
+    <!-- PRODUCTS START -->
+    <section id="products" class="p-5 bg-pink">
+      <div class="container">
+        <h1 class="text-danger fw-bold display-4 pb-5 text-center">Products</h1>
+        <div class="row row-cols-1 row-cols-md-3 g-4 justify-content-evenly">
+          <div class="col">
+            <div class="card">
+              <img src="img/product1.jpg" class="card-img-top" alt="Product 1" />
+              <div class="card-body">
+                <h5 class="card-title">Boba Sundae</h5>
+                <p class="card-text">Perpaduan es krim vanila, saus brown sugar, dan bola bubble tea yang nikmat dijamin bikin kamu ketagihan dan ingin lagi.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card">
+              <img src="img/product2.jpg" class="card-img-top" alt="Product 2" />
+              <div class="card-body">
+                <h5 class="card-title">Strawberry Ice Cream</h5>
+                <p class="card-text">Lucky Sundae Strawberry Ice Cream berisi es krim vanila dengan topping stroberi segar di atasnya.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card">
+              <img src="img/product3.jpg" class="card-img-top" alt="Product 3" />
+              <div class="card-body">
+                <h5 class="card-title">Berrybean Ice Cream</h5>
+                <p class="card-text">Perpaduan manisnya es krim dan berry bean serta asam stroberi dijamin bakal memanjakan lidah!</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card">
+              <img src="img/product4.jpg" class="card-img-top" alt="Product 4" />
+              <div class="card-body">
+                <h5 class="card-title">Mango Sundae</h5>
+                <p class="card-text">Kamu bakal merasakan perpaduan manis es krim dan kesegaran buah mangga yang pastinya bikin nagih!</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card">
+              <img src="img/product5.jpg" class="card-img-top" alt="Product 5" />
+              <div class="card-body">
+                <h5 class="card-title">Pearl Milk Tea</h5>
+                <p class="card-text">Milk tea yang dingin dengan manisnya brown sugar dan boba pearls pastinya bakal memuaskan dahaga dan lidah kamu.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- PRODUCTS END -->
+
+    <!-- FRANCHISE START -->
+    <section id="franchise" class="p-5">
+      <div class="container">
+        <h1 class="text-danger fw-bold display-4 pb-5 text-center">Franchise</h1>
+        <div class="d-sm-flex align-items-center text-center text-sm-start">
+          <div>
+            <img src="img/franchise.png" alt="Franchise" width="300" />
+          </div>
+          <div>
+            <p class="lead pb-4">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos beatae odit debitis obcaecati id quia doloremque nulla dignissimos, fuga nisi, expedita, veritatis temporibus iure maxime ab reprehenderit aut. Quis, placeat!
+            </p>
+            <button class="btn btn-primary btn-lg px-5">Join Our Partnership</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- FRANCHISE END -->
+
+    <!-- CONTACT US START -->
+    <section id="contactus" class="p-5 bg-pink">
+      <div class="container">
+        <h1 class="text-danger fw-bold display-4 pb-5 text-center">Contact Us</h1>
+        <div class="row g-4">
+          <div class="col-md">
+            <div class="mb-3">
+              <label for="name" class="form-label">Name</label>
+              <input type="text" class="form-control" id="name" aria-describedby="basic-addon3 basic-addon4" />
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input type="text" class="form-control" id="email" aria-describedby="basic-addon3 basic-addon4" />
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+              <textarea class="form-control" rows="3" id="message"></textarea>
+            </div>
+            <button class="btn btn-primary">Submit</button>
+          </div>
+          <div class="col-md text-center">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m12!1m8!1m3!1d31727.546777137984!2d106.8466611!3d-6.2711808!3m2!1i1024!2i768!4f13.1!2m1!1smixue%20terdekat!5e0!3m2!1sen!2sid!4v1764543119513!5m2!1sen!2sid"
+              width="400"
+              height="400"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- CONTACT US END -->
+
+    <!-- FOOOTER START -->
+    <footer class="text-center p-5">
+      <div class="pb-2">
+        <i class="h2 bi bi-instagram p-2"></i>
+        <i class="h2 bi bi-facebook p-2"></i>
+        <i class="h2 bi bi-whatsapp p-2"></i>
+      </div>
+      <div>
+        <p class="lead">Copyright &copy; 2025 Mixue Corporation</p>
+      </div>
+    </footer>
+    <!-- FOOOTER END -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <script>
+      $('.nav-link').click(function () {
+        $('.nav-link').removeClass('active'); // hapus aktif dari semua
+        $(this).addClass('active'); // tambahkan ke yang diklik
+      });
+
+      $(window).on('scroll', function () {
+        let scrollPos = $(document).scrollTop();
+        let foundActive = false;
+
+        $('.nav-link').each(function () {
+          let sectionID = $(this).attr('href');
+          let target = $(sectionID);
+
+          if (target.length) {
+            let top = target.position().top - 120;
+            let bottom = top + target.outerHeight();
+
+            // Jika posisi scroll berada di dalam section
+            if (scrollPos >= top && scrollPos < bottom) {
+              $('.nav-link').removeClass('active');
+              $(this).addClass('active');
+              foundActive = true;
+            }
+          }
+        });
+
+        // Jika tidak ada section yang cocok → hapus semua active
+        if (!foundActive) {
+          $('.nav-link').removeClass('active');
+        }
+      });
+    </script>
+  </body>
+</html>
